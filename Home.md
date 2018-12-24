@@ -10,7 +10,9 @@ Download employee ID, name/surname, start date, birthday
 3. Google Calendar API
 
 Wipe all events from custom calendar
+
 Add all anniversaries for this and next year
+
 Add all birthdays for this and next year
 
 ### Actual work
