@@ -3,7 +3,9 @@
 ### Initial assumptions.
 1. PeopleHR api.
 Download employee ID, name/surname, start date, birthday
+
 2. Modify into a form that is easy to work with / easy for Google calendar API
+
 3. Google Calendar API
 Wipe all events from custom calendar
 Add all anniversaries for this and next year
