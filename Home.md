@@ -20,4 +20,4 @@ Add all birthdays for this and next year
 ### Actual work
 1. PeopleHR api
 
-Will dump fill employee data, no way to restrict - sanitise first.
+Will dump full employee data, no way to restrict - sanitise first.
