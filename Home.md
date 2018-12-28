@@ -21,3 +21,16 @@ Add all birthdays for this and next year
 1. PeopleHR api
 
 Will dump full employee data, no way to restrict - sanitise first.
+
+2. Actually working with dictionary is fine.
+
+3. Google Calendar API
+
+Events for not primary calendars (group calendar) have to be removed one by one by ID.
+You have to get all ID's first.
+
+You can then remove the one by one.
+
+Create events
+
+Insert events
