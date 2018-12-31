@@ -1,4 +1,4 @@
-# This project aim is to be an easy to use way of syncing all employee's start date (anniversary) and birthday to google calendar.
+## This project aim is to be an easy to use way of syncing all employee's start date (anniversary) and birthday to google calendar.
 
 I'm making whole think in GCP (you need a project for API to work anyway) but I'm assuming final form will work just as well from local machine (or not)
 
