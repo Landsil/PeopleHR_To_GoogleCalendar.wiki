@@ -13,9 +13,9 @@ Download employee ID, name/surname, start date, birthday
 
 Wipe all events from custom calendar
 
-Add all anniversaries for this and next year
+Add all anniversaries for this and next year (recurring)
 
-Add all birthdays for this and next year
+Add all birthdays for this and next year (recurring)
 
 ### Actual work
 1. PeopleHR api
@@ -29,8 +29,8 @@ Will dump full employee data, no way to restrict - sanitise first.
 Events for not primary calendars (group calendar) have to be removed one by one by ID.
 You have to get all ID's first.
 
-You can then remove the one by one.
+You can then remove them one by one.
 
-Create events
+Create events - recurring event for next year will have wrong title, has to be fixed to create 2 events and subject based on event time on creation time.
 
 Insert events
